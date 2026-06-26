@@ -1,0 +1,34 @@
+@baseUrl=http://localhost:3000
+
+
+### Get All Users
+GET {{baseUrl}}/users
+
+### Get User By ID
+# Change '1' to an actual user ID after creation
+GET {{baseUrl}}/users/1
+
+### Update User
+# Change '1' to an actual user ID
+PATCH {{baseUrl}}/users/1
+Content-Type: application/json
+
+{
+  "fullName": "Updated User Name",
+  "email": "updated@example.com"
+}
+
+### Delete User
+# Change '1' to an actual user ID
+DELETE {{baseUrl}}/users/1
+
+### Create User Directly (Optional - Usually done via Auth Register)
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+  "accountname": "anotheruser1",
+  "password": "password123",
+  "email": "another@example.com",
+  "fullName": "Another User"
+}
